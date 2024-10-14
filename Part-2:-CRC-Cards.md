@@ -1,5 +1,9 @@
 # Entrant
-| First Header  | Second Header |
+| Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Join Waitlist  | Event  |
+| Leave Waitlist  | Notification  |
+| Store entered events  | QR Code Scanner  |
+| Update information  |   |
+| Add/update/remove profile pictures  |   |
+| Receive notifications  |   |
