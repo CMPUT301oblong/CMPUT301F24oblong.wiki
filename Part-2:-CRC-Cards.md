@@ -54,3 +54,15 @@
 | Is scanned by a QR code reader  | Event  |
 |   | Entrant  |
 |   | Organizer  |
+
+# QR code scanner
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Uses camera and scans for QR code  | Entrant  |
+| Is scanned by a QR code reader  | QR code  |
+
+# Map
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Holds information about all entrant coordinates  | Entrant  |
+| Show user locations  |   |
