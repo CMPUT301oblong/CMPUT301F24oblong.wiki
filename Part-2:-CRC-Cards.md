@@ -41,5 +41,16 @@
 |   | Organizers  |
 |   | QR code  |
 |   | Lottery  |
-|   |   |
-|   |   |
+
+# Lottery
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Draws Entrants  | Event  |
+
+# QR code
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Links to an event  | QR code scanner  |
+| Is scanned by a QR code reader  | Event  |
+|   | Entrant  |
+|   | Organizer  |
