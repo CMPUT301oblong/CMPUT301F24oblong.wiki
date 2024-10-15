@@ -8,7 +8,7 @@
 | Add/update/remove profile pictures  |   |
 | Receive notifications  |   |
 | Accept invitations  |   |
-| Decline inviations  |   |
+| Decline invitations  |   |
 | Scans QR codes  |   |
 
 # Organizers
@@ -21,3 +21,25 @@
 | Send notifications to selected/unselected entrant  | Map  |
 | View list of chosen entrants  |   |
 | View entrant locations  |   |
+
+# Admin
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Remove events  | Event  |
+| Remove profiles  | Entrants  |
+| Remove event images  | Organizers  |
+| Remove hashed QR data  |   |
+| Can browse events  |   |
+| Can browse images  |   |
+| Remove facilities  |   |
+
+# Event
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Holds information about the event  | Entrant  |
+| Holds QR code  | Admin  |
+|   | Organizers  |
+|   | QR code  |
+|   | Lottery  |
+|   |   |
+|   |   |
