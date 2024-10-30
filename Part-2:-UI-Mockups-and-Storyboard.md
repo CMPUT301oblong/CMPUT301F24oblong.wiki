@@ -45,3 +45,73 @@ When the “Accept invitation button is pressed”, the user is brought to the �
 
 ![Screenshot 2024-10-30 031300](https://github.com/user-attachments/assets/a1bb5518-55f7-48e6-aefd-896bbf9f1961)  
 This screen allow entrants to review the event and accept an invitation after selected in the lottery to attend the event.
+
+##  Organizer UI
+
+![Screenshot 2024-10-30 031550](https://github.com/user-attachments/assets/7c792f46-ce4b-42a3-bed7-f6956525ca2e)  
+The organizer profile screen shows all the personal information for an organizer as well as their facility info. It also links to the screen to edit their information. Additionally it allows the ability to navigate to an “entrants view” if they’d like to join events themselves.
+
+<br><br>
+
+![Screenshot 2024-10-30 031513](https://github.com/user-attachments/assets/97dba2ef-2e57-48b8-84d7-561ab409ffd2)  
+This screen can be accessed from the edit button on the main organizer profile screen.
+
+<br><br>
+
+![Screenshot 2024-10-30 031516](https://github.com/user-attachments/assets/1dcbdc77-7c8c-49e5-b16f-acbd703ce591)  
+This screen allows organizers to create an event and add the data associated with it.
+
+<br><br>
+
+![Screenshot 2024-10-30 031520](https://github.com/user-attachments/assets/0533c401-7ec5-40c7-bc2e-1a2ca13d381d)  
+This screen provides a way for organizers to review the events they have made.
+
+<br><br>
+
+![Screenshot 2024-10-30 031525](https://github.com/user-attachments/assets/49f1beb1-4d7f-42ba-8ae5-36d905ac5cd7)  
+This is the list of all entrants that have signed up for an event but have not been selected.
+
+<br><br>
+
+![Screenshot 2024-10-30 031529](https://github.com/user-attachments/assets/5d98e1f1-f257-4307-b901-40b2be5271d6)  
+This is the list of all entrants that have been selected
+
+Status indicates whether the selected entrant has signed up for the event.
+
+
+<br><br>
+
+![Screenshot 2024-10-30 031534](https://github.com/user-attachments/assets/df3be461-1244-43f5-8389-d4e75d9f0015)  
+This allows an organizer to edit/view an event and do associated actions.
+
+<br><br>
+
+![Screenshot 2024-10-30 031539](https://github.com/user-attachments/assets/a09bd1a2-613a-4472-ab9e-d65d9f171c63)  
+Displays a map view of the chosen event with pins corresponding to where an entrant scanned the QR code.  Clicking on pins will link to entrant’s profile.
+
+<br><br>
+
+![Screenshot 2024-10-30 031543](https://github.com/user-attachments/assets/8589cd82-b416-4e88-a5f8-f4941e9855e3)  
+This screen allows the organizer to create and send a push notification to groups of entrants being either cancelled entrants, entrants on the waiting list, or selected entrants.
+
+<br><br>
+
+![Screenshot 2024-10-30 031547](https://github.com/user-attachments/assets/4f200cd1-e1b7-43f9-b3d2-4164d638a994)  
+This screen allows an organizer to view the profile of an entrant for one of their events.
+
+<br><br>
+
+##  Admin UI
+
+![Screenshot 2024-10-30 031946](https://github.com/user-attachments/assets/493b0547-6106-45e2-9293-9cd94056fc84)
+![Screenshot 2024-10-30 031954](https://github.com/user-attachments/assets/4f4f04d2-e46b-45c3-8ab3-506e1700886a)
+![Screenshot 2024-10-30 031958](https://github.com/user-attachments/assets/3fea1eb9-efbe-413c-91bf-48aed1095edc)
+![Screenshot 2024-10-30 032001](https://github.com/user-attachments/assets/16def331-3858-4593-a5e6-58f031870217)
+![Screenshot 2024-10-30 032005](https://github.com/user-attachments/assets/30f102c0-4ed7-405f-a8c7-2d58ed5ffe75)
+![Screenshot 2024-10-30 032009](https://github.com/user-attachments/assets/cd63c21b-9f0a-4572-a094-afc0009a0ad9)
+
+
+
+
+
+
