@@ -18,10 +18,4 @@ Mike:
 Seth:  
 
 # Blocking tasks:
-
-Ashlesh:  
-Kayda:  
-Kyle:  
-Majd:  
-Mike:  
-Seth:
+None
