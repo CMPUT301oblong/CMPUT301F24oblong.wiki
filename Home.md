@@ -1,6 +1,6 @@
 Welcome to the CMPUT301F24oblong wiki!
 
-To see our UI Mockups and Storyboarding, download the .fig file [here](https://github.com/CMPUT301oblong/CMPUT301F24oblong/tree/main/figma) and open using Figma.
+This wiki page holds the project's planning and sprint meetings.
 
 # Team Sprint Meetings
 
