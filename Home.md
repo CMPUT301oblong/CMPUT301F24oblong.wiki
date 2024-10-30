@@ -5,5 +5,5 @@ To see our UI Mockups and Storyboarding, download the .fig file [here](https://g
 # Table of Contents
 
 * Project Part 2 (UI Mockup, Storyboarding, and CRC cards)
-> CRC cards
+* * [CRC Cards](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/CRC-Cards)
 * Project Part 3 (Half-way Checkpoint)
