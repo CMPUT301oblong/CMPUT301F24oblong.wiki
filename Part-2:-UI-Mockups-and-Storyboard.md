@@ -147,10 +147,6 @@ Image is a PNG therefore lossless and can be saved/opened for closer examination
 
 <br><br>
 
-![Group 47](https://github.com/user-attachments/assets/18d55f2f-3b58-4f8d-9bd5-32c68c8bd6ad)
-
-
-
 ![Control-V](https://github.com/user-attachments/assets/30f65362-925d-4bec-96ef-571c4bda9551)
 
 
