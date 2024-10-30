@@ -16,3 +16,12 @@ Kyle:
 Majd:  
 Mike:  
 Seth:  
+
+# Prior tasks that must get done for us to progress:
+
+Ashlesh:  
+Kayda:  
+Kyle:  
+Majd:  
+Mike:  
+Seth:
