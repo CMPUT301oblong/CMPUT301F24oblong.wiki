@@ -17,7 +17,7 @@ Majd:
 Mike:  
 Seth:  
 
-# Prior tasks that must get done for us to progress:
+# Blocking tasks:
 
 Ashlesh:  
 Kayda:  
