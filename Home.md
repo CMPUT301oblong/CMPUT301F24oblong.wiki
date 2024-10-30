@@ -18,6 +18,10 @@ To see our UI Mockups and Storyboarding, download the .fig file [here](https://g
 
 # Table of Contents
 
+* **Project Part 1 (Team)**  
+  
+  * Team Members
+
 * **Project Part 2 (UI Mockup, Storyboarding, and CRC cards)**  
   
   * [CRC Cards](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/CRC-Cards)  
