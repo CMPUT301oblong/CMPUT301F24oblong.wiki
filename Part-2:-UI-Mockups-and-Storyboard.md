@@ -139,6 +139,11 @@ Displays the chosen events name and description with options to delete the event
 ![Screenshot 2024-10-30 032009](https://github.com/user-attachments/assets/cd63c21b-9f0a-4572-a094-afc0009a0ad9)  
 Displays the chosen entrants details and profile picture with the option to delete their profile
 
+# Storyboard
+
+![Group 47](https://github.com/user-attachments/assets/18d55f2f-3b58-4f8d-9bd5-32c68c8bd6ad)
+
+
 
 
 
