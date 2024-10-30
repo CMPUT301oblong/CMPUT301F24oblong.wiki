@@ -141,6 +141,10 @@ Displays the chosen entrants details and profile picture with the option to dele
 
 # Storyboard
 
+Image is a PNG therefore lossless and can be saved/opened for closer examination
+
+<br><br>
+
 ![Group 47](https://github.com/user-attachments/assets/18d55f2f-3b58-4f8d-9bd5-32c68c8bd6ad)
 
 
