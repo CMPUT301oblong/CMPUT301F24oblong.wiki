@@ -5,4 +5,5 @@ To see our UI Mockups and Storyboarding, download the .fig file [here](https://g
 # Table of Contents
 
 * Project Part 2 (UI Mockup, Storyboarding, and CRC cards)
+> CRC cards
 * Project Part 3 (Half-way Checkpoint)
