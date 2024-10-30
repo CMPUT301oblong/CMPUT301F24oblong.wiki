@@ -10,9 +10,9 @@ Seth:
 
 # What we are planning to do:
 
-Ashlesh:
-Kayda:
-Kyle:
-Majd:
-Mike:
-Seth:
+Ashlesh:  
+Kayda:  
+Kyle:  
+Majd:  
+Mike:  
+Seth:  
