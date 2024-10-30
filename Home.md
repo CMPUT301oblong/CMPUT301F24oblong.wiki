@@ -4,7 +4,17 @@ To see our UI Mockups and Storyboarding, download the .fig file [here](https://g
 
 # Team Sprint Meetings
 
-  [10-31](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Sprint-Meeting-10%E2%80%9031)
+  [10-31](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Sprint-Meeting-10%E2%80%9031)  
+  
+  [11-07](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Sprint-Meeting-11%E2%80%9007)  
+  
+  [11-14](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Sprint-Meeting-11%E2%80%9014)  
+  
+  [11-21](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Sprint-Meeting-11%E2%80%9021)  
+  
+  [11-28](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Sprint-Meeting-11%E2%80%9028)  
+  
+
 
 # Table of Contents
 
