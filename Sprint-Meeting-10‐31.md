@@ -14,7 +14,7 @@ Kyle:  Set up database and linking to the app.
   
 Majd:  Setting up the event class and handling displaying events within the event list.
   
-Mike:  
+Mike:  Setting up the Unique Device Identifier on the App and linking it to a user's profile on firebase.
   
 Seth:  
   
