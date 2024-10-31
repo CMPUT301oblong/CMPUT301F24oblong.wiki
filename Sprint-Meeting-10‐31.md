@@ -8,7 +8,7 @@ As a group, we updated CRC cards, UI mockups and Storyboard. Set up wiki and we 
 
 Ashlesh:  Implement the QR code generator and link it to the firebase. Finish setting up QR scanner
   
-Kayda:  
+Kayda:  Set up Notification class and push notification functionality
   
 Kyle:  Set up database and linking to the app.
   
