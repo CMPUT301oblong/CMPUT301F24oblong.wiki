@@ -1,16 +1,6 @@
 # What we did since last meeting:
 
-Ashlesh:  
-  
-Kayda:  
-  
-Kyle:  
-  
-Majd:  
-  
-Mike:  
-  
-Seth:  
+As a group, we updated CRC cards, UI mockups and Storyboard. Set up wiki and we setup the layout files for the activities.
   
 
 
@@ -20,9 +10,9 @@ Ashlesh:
   
 Kayda:  
   
-Kyle:  
+Kyle:  Set up database and linking to the app.
   
-Majd:  
+Majd:  Setting up the event class and handling displaying events within the event list.
   
 Mike:  
   
