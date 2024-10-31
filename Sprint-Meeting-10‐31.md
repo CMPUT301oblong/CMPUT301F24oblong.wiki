@@ -6,7 +6,7 @@ As a group, we updated CRC cards, UI mockups and Storyboard. Set up wiki and we 
 
 # What we are planning to do:
 
-Ashlesh:  Implement the QR code scanner and link it to the firebase
+Ashlesh:  Implement the QR code generator and link it to the firebase. Finish setting up QR scanner
   
 Kayda:  
   
