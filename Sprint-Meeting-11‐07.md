@@ -2,6 +2,9 @@
 
 
 Ashlesh:  
+ * Completed Assigned User Stories
+ * Added Class that converts images to Bas64 for storage in Firebase
+ * Wrote Test case for Events class
   
 Kayda: Implemented Organizer send notification and some Entrant Tests
  * Originally implemented using Firebase Cloud Messaging. Firebase allowed users to receive notifications immediately
@@ -28,7 +31,7 @@ Seth:
 
 # What we are planning to do:
 
-As a group: Finalize UML diagrams, test case, documentation, update mock ups and storyboard.
+As a group: Finalize UML diagrams, test cases, documentation, update mock ups and storyboard.
 
 Ashlesh:  
   
