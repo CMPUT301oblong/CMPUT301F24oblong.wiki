@@ -9,7 +9,8 @@ Kyle: completed assigned user stories, see sprint table for full list of user st
   
 Majd:  
   
-Mike:  <details>
+Mike:  
+<details>
 <summary>Completed user stories</summary>
 <br>
 * Implemented navigation and event fetching for organizers and entrants. 
