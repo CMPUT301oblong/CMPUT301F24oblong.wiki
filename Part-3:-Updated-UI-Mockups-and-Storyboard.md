@@ -6,7 +6,7 @@
 
 ##  Entrant UI
 
-![Screenshot 2024-11-08 140757](https://github.com/user-attachments/assets/fa351f3d-be11-4e1f-a24a-44bdb993df9c)
+![Screenshot 2024-11-08 140757](https://github.com/user-attachments/assets/fa351f3d-be11-4e1f-a24a-44bdb993df9c)  
 This dialog fragment pops up if you are a new user to the app.
 
 <br><br>
