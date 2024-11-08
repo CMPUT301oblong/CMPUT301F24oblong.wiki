@@ -38,7 +38,7 @@ This wiki page holds the project's planning and sprint meetings.
   
   * Test Cases  
   
-  * UML Diagrams (Object-Oriented Design)  
+  * [UML Diagrams (Object-Oriented Design)](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-UML-Diagram)  
   
   * Product Backlog  
   
