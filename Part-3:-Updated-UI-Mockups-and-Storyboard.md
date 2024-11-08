@@ -36,13 +36,18 @@ This is the screen that pops up after scanning QR code
 
 <br><br>
 
-![Screenshot 2024-10-30 030009](https://github.com/user-attachments/assets/f403cbe5-7c2d-4f98-9fd3-1085634b7f8c)  
-This screen shows entrants the information for an event they have signed up for and been chosen to attend.  
+ 
+![Screenshot 2024-11-08 141752](https://github.com/user-attachments/assets/6d16bd72-2f99-4e5f-a2f2-f8192ff2a9c1)  
+This screen shows all the events a entrant is attending.  
 
 <br><br>
 
+![Screenshot 2024-11-08 141922](https://github.com/user-attachments/assets/257fe261-4104-4783-ba3a-709e12afa73c)  
+This screen shows entrants the information for an event they have signed up for and have been chosen to attend. 
+
+<br><br>
 ![Screenshot 2024-10-30 030013](https://github.com/user-attachments/assets/7d6c7331-abd6-4245-a743-10fbf1585bec)  
-This screen shows entrants the information for an event they have signed up for and have not been chosen to attend.  
+This screen shows entrants the information for an event they have signed up for and have not been chosen to attend. 
 
 <br><br>
 
