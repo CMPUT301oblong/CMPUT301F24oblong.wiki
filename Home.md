@@ -30,7 +30,7 @@ This wiki page holds the project's planning and sprint meetings.
 
 * **Project Part 3 (Half-way Checkpoint)**  
   
-  * Addressing Feedback  
+  * [Addressing Feedback](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Addressing-TA-Feedback)  
   
   * Code Base of Prototype 
    
