@@ -14,6 +14,11 @@ Kayda: Implemented Organizer send notification and some Entrant Tests
 Kyle: completed assigned user stories, see sprint table for full list of user stories
   
 Majd:  
+ * Created Event Class.
+ * Made create event activity that will make an event object and put it into database. 
+ * Implemented view event activity for Organizers with ability to change poster within it.
+ * Worked on organizer's My Event activity to get and display events. 
+ * Worked on UML
   
 Mike:
 > * Implemented navigation and event fetching for organizers and entrants. 
