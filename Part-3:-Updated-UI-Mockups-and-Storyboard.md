@@ -80,13 +80,13 @@ This screen can be accessed from the edit profile button and lets you edit your 
 This screen can be accessed from the edit facility button on the main organizer profile screen.
 
 <br><br>
-
-![Screenshot 2024-10-30 031520](https://github.com/user-attachments/assets/0533c401-7ec5-40c7-bc2e-1a2ca13d381d)  
+ 
+![Screenshot 2024-11-08 140434](https://github.com/user-attachments/assets/bfebfa97-bb8a-4f9e-b568-04fe414161ef)  
 This screen allows organizers to create an event and add the data associated with it.
 
 <br><br>
 
-![Screenshot 2024-10-30 031525](https://github.com/user-attachments/assets/49f1beb1-4d7f-42ba-8ae5-36d905ac5cd7)  
+![Screenshot 2024-11-08 140550](https://github.com/user-attachments/assets/e981cd66-5459-4891-a912-61ff06191ece)  
 This screen provides a way for organizers to review the events they have made.
 
 <br><br>
@@ -104,7 +104,7 @@ Status indicates whether the selected entrant has signed up for the event.
 
 <br><br>
 
-![Screenshot 2024-10-30 031539](https://github.com/user-attachments/assets/a09bd1a2-613a-4472-ab9e-d65d9f171c63)  
+![Screenshot 2024-11-08 140627](https://github.com/user-attachments/assets/8b9317f4-9211-4c40-b727-cab20cd0404a)  
 This allows an organizer to edit/view an event and do associated actions.
 
 <br><br>
