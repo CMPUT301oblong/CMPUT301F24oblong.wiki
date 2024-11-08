@@ -82,7 +82,7 @@ This screen can be accessed from the edit profile button and lets you edit your 
 <br><br>
 
 ![Screenshot 2024-11-08 135508](https://github.com/user-attachments/assets/7f271b73-d9dc-4e02-8656-63fad53c94e8)  
-This screen can be accessed from the edit facility button on the main organizer profile screen.
+This screen can be accessed from the edit facility button on the main organizer profile screen and lets you edit the facility profile.
 
 <br><br>
  
