@@ -56,11 +56,6 @@ This screen shows events that are upcoming and the entrant's status for said eve
 
 <br><br>
 
-![Screenshot 2024-10-30 031256](https://github.com/user-attachments/assets/cf710605-8234-4d41-b4d3-23dd7ef2d996)  
-When the “Accept invitation button is pressed”, the user is brought to the “Event Accept Description” and if the event is accepted, the button changes to “View”.
-
-<br><br>
-
 ![Screenshot 2024-10-30 031300](https://github.com/user-attachments/assets/a1bb5518-55f7-48e6-aefd-896bbf9f1961)  
 This screen allow entrants to review the event and accept an invitation after selected in the lottery to attend the event.
 
