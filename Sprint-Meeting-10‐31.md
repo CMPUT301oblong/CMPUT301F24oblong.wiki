@@ -16,7 +16,7 @@ Majd:  Setting up the event class and handling displaying events within the even
   
 Mike:  Setting up the Unique Device Identifier on the App and linking it to a user's profile on firebase.
   
-Seth:  
+Seth:  Working on organizers being able to see users who joined the waiting list for their events.
   
 
 # Blocking tasks:
