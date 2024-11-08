@@ -40,7 +40,7 @@ This wiki page holds the project's planning and sprint meetings.
   
   * [UML Diagrams (Object-Oriented Design)](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-UML-Diagram)  
   
-  * [Product Backlog] (https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Project-Backlog)  
+  * [Product Backlog](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Project-Backlog)  
   
   * [Updated UI Mockups and Storyboard Sequences](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Updated-UI-Mockups-and-Storyboard)  
 
