@@ -62,7 +62,7 @@ This screen allow entrants to review the event and accept an invitation after se
 ##  Organizer UI
 
 ![Screenshot 2024-11-08 140757](https://github.com/user-attachments/assets/9e5eaf3e-16e0-486f-9127-6bddbe204575)  
-This dialog fragment pops up when you do not have a facility yet.
+This dialog fragment pops up when you do not have a facility yet. Fill in with info and it will make facility profile.
 
 <br><br>
 
