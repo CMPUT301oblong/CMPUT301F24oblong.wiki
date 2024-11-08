@@ -66,7 +66,7 @@ This screen allow entrants to review the event and accept an invitation after se
 
 ##  Organizer UI
 
-![Screenshot 2024-11-08 140757](https://github.com/user-attachments/assets/9e5eaf3e-16e0-486f-9127-6bddbe204575)
+![Screenshot 2024-11-08 140757](https://github.com/user-attachments/assets/9e5eaf3e-16e0-486f-9127-6bddbe204575)  
 This dialog fragment pops up when you do not have a facility yet.
 
 <br><br>
@@ -124,7 +124,7 @@ Displays a map view of the chosen event with pins corresponding to where an entr
 
 <br><br>
 
-![Screenshot 2024-10-30 031547](https://github.com/user-attachments/assets/4f200cd1-e1b7-43f9-b3d2-4164d638a994)  
+![Screenshot 2024-11-08 141235](https://github.com/user-attachments/assets/09edb9bb-8834-4e95-89dd-25cbce73a3e1)  
 This screen allows the organizer to create and send a push notification to groups of entrants being either cancelled entrants, entrants on the waiting list, or selected entrants.
 
 <br><br>
