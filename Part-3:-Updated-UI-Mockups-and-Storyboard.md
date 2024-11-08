@@ -5,8 +5,14 @@
 # UI Mockup
 
 ##  Entrant UI
-![Screenshot 2024-10-30 025831](https://github.com/user-attachments/assets/c2af7119-f1a3-46a0-b606-103f072f3f9d)  
-The entrant profile screen shows all the personal information for an entrant and also allows them to create a facility and become an organizer as links to the screen to edit their information.  
+
+![Screenshot 2024-11-08 135915](https://github.com/user-attachments/assets/b9300862-4202-4050-bb9b-316824ee3e1f)  
+The entrant profile screen shows all the personal information for an entrant and also allows them to create a facility and become an organizer as links to the screen to edit their information. 
+
+<br><br>
+
+![Screenshot 2024-11-08 135726](https://github.com/user-attachments/assets/6db45fda-541f-44ac-9bc3-f3639b881176)  
+The entrant profile screen shows all the personal information for an entrant and also allows them to view their organizer profile after they made it. 
 
 <br><br>
 
