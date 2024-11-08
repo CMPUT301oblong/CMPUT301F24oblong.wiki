@@ -9,7 +9,7 @@ Add any additional user stories that we need such that we can create the app:
 
 
 Take our sprint planning project page and turn it into table in our wiki:
->Doing this now.
+>Will be done before 4pm.
 
 
 Improve aesthetics of the application:  
