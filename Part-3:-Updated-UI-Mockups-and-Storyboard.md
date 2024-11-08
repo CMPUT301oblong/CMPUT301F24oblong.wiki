@@ -51,8 +51,8 @@ This screen shows entrants the information for an event they have signed up for 
 
 <br><br>
 
-![Screenshot 2024-10-30 030017](https://github.com/user-attachments/assets/dfd58bf6-9302-4f85-9b16-d00bb6344b02)  
-This screen shows events that a user has been waitlisted for.
+![Screenshot 2024-11-08 142546](https://github.com/user-attachments/assets/5858737b-a3da-4752-8fa3-0ef9c4a432ba)  
+This screen shows events that are upcoming and the entrant's status for said event(waitlisted, cancelled).
 
 <br><br>
 
