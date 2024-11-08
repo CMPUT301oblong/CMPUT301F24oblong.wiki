@@ -15,14 +15,19 @@ The entrant profile screen shows all the personal information for an entrant and
 The entrant profile screen shows all the personal information for an entrant and also allows them to view their organizer profile after they made it. 
 
 <br><br>
-
-![Screenshot 2024-10-30 025958](https://github.com/user-attachments/assets/96f39f4b-e3ec-4d35-8016-1979f185ae0a)  
+ 
+![Screenshot 2024-11-08 140039](https://github.com/user-attachments/assets/59e467c8-8e96-474f-ac26-fe67fb089d34)  
 This screen allows entrants to edit their profile.  
 
 <br><br>
 
-![Screenshot 2024-10-30 030004](https://github.com/user-attachments/assets/b2361ee0-74bb-4bec-b959-7086124648a6)  
+![Screenshot 2024-11-08 140126](https://github.com/user-attachments/assets/bb445085-441f-4dde-925b-230286f8af6f)  
 This screen allows users to scan QR codes for events, once scanned they will bring the entrant to the “join event” screen.  
+
+<br><br>
+
+![Screenshot 2024-11-08 140258](https://github.com/user-attachments/assets/c348c302-0714-4c94-ac89-6949d491bd60)  
+This is the screen that pops up after scanning QR code
 
 <br><br>
 
