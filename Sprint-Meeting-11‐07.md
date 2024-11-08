@@ -3,7 +3,7 @@
 
 Ashlesh:  
   
-Kayda:  
+Kayda:  Added Notification class and organizer create notification functionality
   
 Kyle:  
   
