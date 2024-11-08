@@ -3,7 +3,10 @@
 
 Ashlesh:  
   
-Kayda: 
+Kayda: Implemented Organizer send notification and some Entrant Tests
+ * Originally implemented using Firebase Cloud Messaging. Firebase allowed users to receive notifications immediately
+ * Hit block: organizers couldn't send notifications using FCM without separate server for security reasons
+ * Re-implimented send notification: organizers add notifications to database using eventID
   
 Kyle: completed assigned user stories, see sprint table for full list of user stories
   
