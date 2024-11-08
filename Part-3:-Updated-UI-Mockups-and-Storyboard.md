@@ -168,7 +168,8 @@ Image is a PNG therefore lossless and can be saved/opened for closer examination
 
 <br><br>
 
-![Control-V](https://github.com/user-attachments/assets/30f65362-925d-4bec-96ef-571c4bda9551)
+![1_storyboard_part_3](https://github.com/user-attachments/assets/3d41ce39-3534-4a4b-a01a-3ae52595ca11)
+
 
 
 
