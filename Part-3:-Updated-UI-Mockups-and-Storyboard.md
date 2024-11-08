@@ -55,13 +55,18 @@ This screen allows an organizer to view the profile of an entrant for one of the
 
 <br><br>
 
-![Screenshot 2024-11-08 134916](https://github.com/user-attachments/assets/1b004905-a706-4be2-8eaf-ee97aad60829)  
+![Screenshot 2024-11-08 135334](https://github.com/user-attachments/assets/8b833d69-beb9-47f6-ad6d-e4856c4db1eb)  
 The organizer profile screen shows all the personal information for an organizer as well as their facility info. It also links to the screen to edit their information. Additionally it allows the ability to navigate to an “entrants view” if they’d like to join events themselves.
 
 <br><br>
 
-![Screenshot 2024-10-30 031516](https://github.com/user-attachments/assets/1dcbdc77-7c8c-49e5-b16f-acbd703ce591)  
-This screen can be accessed from the edit button on the main organizer profile screen.
+![Screenshot 2024-11-08 135620](https://github.com/user-attachments/assets/c12005fc-500c-4bda-a52e-6edc19c67f64)  
+This screen can be accessed from the edit profile button and lets you edit your profile.
+
+<br><br>
+
+![Screenshot 2024-11-08 135508](https://github.com/user-attachments/assets/7f271b73-d9dc-4e02-8656-63fad53c94e8)  
+This screen can be accessed from the edit facility button on the main organizer profile screen.
 
 <br><br>
 
