@@ -6,6 +6,11 @@
 
 ##  Entrant UI
 
+![Screenshot 2024-11-08 140757](https://github.com/user-attachments/assets/fa351f3d-be11-4e1f-a24a-44bdb993df9c)
+This dialog fragment pops up if you are a new user to the app.
+
+<br><br>
+
 ![Screenshot 2024-11-08 135915](https://github.com/user-attachments/assets/b9300862-4202-4050-bb9b-316824ee3e1f)  
 The entrant profile screen shows all the personal information for an entrant and also allows them to create a facility and become an organizer as links to the screen to edit their information. 
 
@@ -60,6 +65,11 @@ When the “Accept invitation button is pressed”, the user is brought to the �
 This screen allow entrants to review the event and accept an invitation after selected in the lottery to attend the event.
 
 ##  Organizer UI
+
+![Screenshot 2024-11-08 140757](https://github.com/user-attachments/assets/9e5eaf3e-16e0-486f-9127-6bddbe204575)
+This dialog fragment pops up when you do not have a facility yet.
+
+<br><br>
 
 ![Screenshot 2024-10-30 031550](https://github.com/user-attachments/assets/7c792f46-ce4b-42a3-bed7-f6956525ca2e)  
 This screen allows an organizer to view the profile of an entrant for one of their events.
