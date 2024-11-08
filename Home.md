@@ -34,7 +34,7 @@ This wiki page holds the project's planning and sprint meetings.
   
   * Code Base of Prototype 
    
-  * Code Documentation  
+  * [Code Documentation](https://github.com/CMPUT301oblong/CMPUT301F24oblong/tree/main/doc/javadoc)  
   
   * [Test Cases](https://github.com/CMPUT301oblong/CMPUT301F24oblong/tree/main/oblongApp/app/src/androidTest/java/com/example/oblong)  
   
