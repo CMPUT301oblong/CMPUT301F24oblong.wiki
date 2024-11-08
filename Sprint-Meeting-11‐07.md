@@ -23,7 +23,7 @@ Ashlesh:
   
 Kayda:  
   
-Kyle:  
+Kyle:  finish UML, unit tests, final test of app
   
 Majd:  
   
