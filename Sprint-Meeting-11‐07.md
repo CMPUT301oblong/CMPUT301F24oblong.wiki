@@ -5,7 +5,7 @@ Ashlesh:
   
 Kayda: 
   
-Kyle:  
+Kyle: completed assigned user stories, see sprint table for full list of user stories
   
 Majd:  
   
