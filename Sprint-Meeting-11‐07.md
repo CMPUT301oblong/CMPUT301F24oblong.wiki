@@ -29,9 +29,9 @@ Mike:
 </details>
 
 
-  
 Seth:  
-  
+> * Implemented entrant accept/decline functionality for joining the event or being removed from the waitlist in the database.
+> * implemented organizers ability to see all entrants in waitlist.
 
 
 # What we are planning to do:
