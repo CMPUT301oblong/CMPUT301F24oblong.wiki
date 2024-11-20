@@ -21,12 +21,11 @@ Majd:
  * Worked on UML
   
 Mike:
-> * Implemented navigation and event fetching for organizers and entrants. 
-> * Also implemented unique user IDs that remain persistent on app closure. 
-> * Event fetching is done in real time with firebase for the entrant MyEvent and AllEvents. 
-> * Can now create users, organizers, facilities, and edit their properties 
-> * Some Instrumented Tests and Bugfixes
-</details>
+ * Implemented navigation and event fetching for organizers and entrants. 
+ * Also implemented unique user IDs that remain persistent on app closure. 
+ * Event fetching is done in real time with firebase for the entrant MyEvent and AllEvents. 
+ * Can now create users, organizers, facilities, and edit their properties 
+ * Some Instrumented Tests and Bugfixes
 
 
 Seth:  
