@@ -19,7 +19,9 @@ Majd:
 Mike:  
   
 Seth:  
-  
+ * added view attendees button
+ * admin delete facility functionality
+ * organizer cancel entrants functionality
 
 
 # What we are planning to do:
