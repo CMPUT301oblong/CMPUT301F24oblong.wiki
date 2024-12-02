@@ -16,7 +16,7 @@ Seth:
 
 # What we are planning to do:
 
-Ashlesh:  
+Ashlesh:  Reading Week
   
 Kayda:  
   
