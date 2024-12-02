@@ -10,7 +10,7 @@ Majd: Reading Week
   
 Mike:  
   
-Seth:  
+Seth: Reading Week
   
 
 
@@ -38,6 +38,9 @@ Majd:
 Mike:  
   
 Seth:  
+* plan to implement view attendees button
+* organizers will be able to cancel entrants who did not sign up
+* facility removal for admins
   
 
 # Blocking tasks:
