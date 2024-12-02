@@ -1,6 +1,6 @@
 # What we did since last meeting:
 
-Ashlesh:  
+Ashlesh:  Started drafting solutions for deleting QR code hashed data
   
 Kayda:  
   
