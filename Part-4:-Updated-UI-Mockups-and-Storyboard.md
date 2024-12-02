@@ -3,6 +3,7 @@
 
 
 # UI Mockup
+![UIPart4](https://github.com/user-attachments/assets/0875ce7a-14c9-41ec-8d3a-ee8d1f04b642)
 
 This is the Storyboard:
 ![storyboardPart4](https://github.com/user-attachments/assets/dd80bc3f-15e8-411a-bd53-22aa7edf93a3)
