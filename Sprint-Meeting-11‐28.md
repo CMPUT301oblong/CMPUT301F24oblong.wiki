@@ -3,9 +3,9 @@
 Ashlesh:  Started drafting solutions for deleting QR code hashed data, Worked on adding required methods to imageUtils to fix bugs
   
 Kayda:  
- * added unit tests
- * wrote Javadocs for organizers and admin
- * added notification to be sent when new entrant drawn when selected entrant declines
+ * Added Android System Notifications - enabling app notification permissions, building notifications and channels
+ * notifications created and sent to selected and non-selected participants when event draw button pressed
+ * Custom notification bug fixes
   
 Kyle:  
  * added unit tests (5)
@@ -26,8 +26,11 @@ Seth:
 
 Ashlesh:  Finish Assigned User stories
   
-Kayda:  
-  
+Kayda:
+ * add unit tests
+ * write Javadocs
+ * add notification to be sent when new entrant drawn when selected entrant declines
+
 Kyle:  
   
 Majd:  
