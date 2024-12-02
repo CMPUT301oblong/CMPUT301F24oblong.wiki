@@ -1,6 +1,6 @@
 # What we did since last meeting:
 
-Ashlesh:  Started drafting solutions for deleting QR code hashed data
+Ashlesh:  Started drafting solutions for deleting QR code hashed data, Worked on adding required methods to imageUtils to fix bugs
   
 Kayda:  
   
