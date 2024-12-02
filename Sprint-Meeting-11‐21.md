@@ -6,7 +6,7 @@ Kayda:
   
 Kyle:  
   
-Majd:  
+Majd: Reading Week
   
 Mike:  
   
@@ -22,7 +22,11 @@ Kayda:
   
 Kyle:  
   
-Majd:  
+Majd:
+ * Limit amount of people that can join by the waitlist amount.
+ * Work on the drawing new entrants when one declines feature. 
+ * Fix bugs.
+ * Work on unit tests.
   
 Mike:  
   
