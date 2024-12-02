@@ -4,7 +4,7 @@ Ashlesh:
   
 Kayda:  
   
-Kyle:  
+Kyle:  Reading Week
   
 Majd: Reading Week
   
@@ -20,7 +20,11 @@ Ashlesh:
   
 Kayda:  
   
-Kyle:  
+Kyle: 
+ * Implement loaction tracking
+ * Implement lists of entrants for organizers
+ * Fix bugs.
+ * Work on unit tests.
   
 Majd:
  * Limit amount of people that can join by the waitlist amount.
