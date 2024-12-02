@@ -6,7 +6,10 @@ Kayda:
   
 Kyle:  
   
-Majd:  
+Majd:
+ * Limit amount of people that can join by the waitlist amount.
+ * Work on the drawing new entrants when one declines feature. 
+ * Fix bugs.
   
 Mike:  
   
@@ -23,6 +26,10 @@ Kayda:
 Kyle:  
   
 Majd:  
+ * Work on admin image browser and implement ability to delete an image.
+ * Work on the Create Event screen for organizers to update UI and implement deadline selection.
+ * Fix bugs.
+ * Update UML.
   
 Mike:  
   
