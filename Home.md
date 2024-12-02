@@ -50,7 +50,7 @@ This wiki page holds the project's planning and sprint meetings.
   
   * [Addressing Feedback](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-4:-Addressing-Feedback)  
   
-  * [Code Base of Prototype](https://github.com/CMPUT301oblong/CMPUT301F24oblong/releases/tag/Halfway)  
+  * [Code Base of Prototype](https://github.com/CMPUT301oblong/CMPUT301F24oblong/releases/tag/Final-Part)  
    
   * [Code Documentation](https://cmput301oblong.github.io/CMPUT301F24oblong/)  [SOURCE](https://github.com/CMPUT301oblong/CMPUT301F24oblong/tree/main/docs)
   
