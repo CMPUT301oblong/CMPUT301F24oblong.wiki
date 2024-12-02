@@ -2,7 +2,7 @@
 
 Ashlesh:  
   
-Kayda:  
+Kayda:  Reading Week
   
 Kyle:  Reading Week
   
@@ -19,6 +19,8 @@ Seth:
 Ashlesh:  
   
 Kayda:  
+ * Implement Android System Notifications
+ * Retrieve entrant notifications
   
 Kyle: 
  * Implement loaction tracking
