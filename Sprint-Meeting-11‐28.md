@@ -20,7 +20,7 @@ Seth:
 
 # What we are planning to do:
 
-Ashlesh:  
+Ashlesh:  Finish Assigned User stories
   
 Kayda:  
   
