@@ -6,5 +6,5 @@ We assigned ourselves user stories and starting working on them for the next wee
 # [Nov 21](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Sprint-Meeting-11%E2%80%9021): 
 We finished our user stories and are now finalizing our UML, test cases, documentation.
 
-# [Nov 27](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Sprint-Meeting-11%E2%80%9028): 
+# [Nov 28](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Sprint-Meeting-11%E2%80%9028): 
 We finished our user stories and are now finalizing our UML, test cases, documentation.
