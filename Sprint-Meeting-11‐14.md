@@ -6,7 +6,7 @@ Kayda:
   
 Kyle:  
   
-Majd:  
+Majd: Finished up my assigned user stories and worked on the UML.
   
 Mike:  
   
@@ -22,7 +22,7 @@ Kayda:
   
 Kyle:  
   
-Majd:  
+Majd: Reading Week
   
 Mike:  
   
