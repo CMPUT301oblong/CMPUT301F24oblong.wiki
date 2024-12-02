@@ -1,4 +1,4 @@
-# [Link to the Figma File with all the UI Mockups and Storyboard](https://github.com/CMPUT301oblong/CMPUT301F24oblong/tree/main/figma/Part_3_Figma)
+# [Link to the Figma File with all the UI Mockups and Storyboard](https://github.com/CMPUT301oblong/CMPUT301F24oblong/tree/main/figma/Part_4_Figma)
 
 
 
