@@ -10,7 +10,7 @@ Majd: Finished up my assigned user stories and worked on the UML.
   
 Mike:  
   
-Seth:  
+Seth: Finished up assigned user stories and worked on the UML.
   
 
 
@@ -26,7 +26,7 @@ Majd: Reading Week
   
 Mike:  
   
-Seth:  
+Seth: Reading Week
   
 
 # Blocking tasks:
