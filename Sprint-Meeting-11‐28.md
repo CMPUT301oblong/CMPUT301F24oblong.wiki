@@ -5,7 +5,8 @@ Ashlesh:
 Kayda:  
   
 Kyle:  
-  
+ * added unit tests (5)
+ * Fixed bugs.
 Majd:
  * Limit amount of people that can join by the waitlist amount.
  * Work on the drawing new entrants when one declines feature. 
