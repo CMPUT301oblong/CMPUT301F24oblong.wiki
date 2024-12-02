@@ -1,6 +1,6 @@
 # What we did since last meeting:
 
-Ashlesh:  
+Ashlesh:  Finished up assigned user stories and worked on Javadoc
   
 Kayda:  
   
