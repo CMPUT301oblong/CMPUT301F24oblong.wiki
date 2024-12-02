@@ -45,3 +45,21 @@ This wiki page holds the project's planning and sprint meetings.
   * [Updated UI Mockups and Storyboard Sequences](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Updated-UI-Mockups-and-Storyboard)  
 
   * [Sprint Planning](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Sprint-Planning) 
+
+* **Project Part 4 (Final Release)**  
+  
+  * [Addressing Feedback](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Addressing-Feedback)  
+  
+  * [Code Base of Prototype](https://github.com/CMPUT301oblong/CMPUT301F24oblong/releases/tag/Halfway)  
+   
+  * [Code Documentation](https://cmput301oblong.github.io/CMPUT301F24oblong/)  [SOURCE](https://github.com/CMPUT301oblong/CMPUT301F24oblong/tree/main/docs)
+  
+  * [Test Cases](https://github.com/CMPUT301oblong/CMPUT301F24oblong/tree/main/oblongApp/app/src/androidTest/java/com/example/oblong)  
+  
+  * [UML Diagrams (Object-Oriented Design)](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-UML-Diagram)  
+  
+  * [Product Backlog](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Project-Backlog)  
+  
+  * [Updated UI Mockups and Storyboard Sequences](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Updated-UI-Mockups-and-Storyboard)  
+
+  * [Sprint Planning](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Sprint-Planning) 
