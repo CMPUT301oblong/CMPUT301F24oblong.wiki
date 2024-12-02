@@ -21,6 +21,7 @@ Ashlesh:
 Kayda:  
  * Implement Android System Notifications
  * Retrieve entrant notifications
+ * Fix notification bugs
   
 Kyle: 
  * Implement loaction tracking
