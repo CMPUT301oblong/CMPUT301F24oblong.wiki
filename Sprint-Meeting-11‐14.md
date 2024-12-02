@@ -2,7 +2,7 @@
 
 Ashlesh:  Finished up assigned user stories and worked on Javadoc
   
-Kayda:  
+Kayda:  Finished assigned user stories and worked on testing
   
 Kyle:  Finished up my assigned user stories (see backlog) and worked on the UML with Majd.
   
@@ -18,7 +18,7 @@ Seth:
 
 Ashlesh:  Reading Week
   
-Kayda:  
+Kayda:  Reading Week
   
 Kyle:  
   
