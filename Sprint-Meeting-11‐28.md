@@ -3,6 +3,9 @@
 Ashlesh:  Started drafting solutions for deleting QR code hashed data, Worked on adding required methods to imageUtils to fix bugs
   
 Kayda:  
+ * added unit tests
+ * wrote Javadocs for organizers and admin
+ * added notification to be sent when new entrant drawn when selected entrant declines
   
 Kyle:  
  * added unit tests (5)
