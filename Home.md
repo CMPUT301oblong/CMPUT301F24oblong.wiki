@@ -56,7 +56,7 @@ This wiki page holds the project's planning and sprint meetings.
   
   * [Test Cases](https://github.com/CMPUT301oblong/CMPUT301F24oblong/tree/main/oblongApp/app/src/androidTest/java/com/example/oblong)  
   
-  * [UML Diagrams (Object-Oriented Design)](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-UML-Diagram)  
+  * [UML Diagrams (Object-Oriented Design)](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-4:-UML-Diagram)  
   
   * [Product Backlog](https://github.com/CMPUT301oblong/CMPUT301F24oblong/wiki/Part-3:-Project-Backlog)  
   
