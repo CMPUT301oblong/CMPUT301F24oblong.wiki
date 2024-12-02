@@ -4,7 +4,7 @@ Ashlesh:
   
 Kayda:  
   
-Kyle:  
+Kyle:  Finished up my assigned user stories (see backlog) and worked on the UML with Majd.
   
 Majd: Finished up my assigned user stories and worked on the UML.
   
