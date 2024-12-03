@@ -8,7 +8,7 @@ Kyle:  Finished up my assigned user stories (see backlog) and worked on the UML 
   
 Majd: Finished up my assigned user stories and worked on the UML.
   
-Mike:  
+Mike:  Finished assigned stories and worked on instrumented tests
   
 Seth: Finished up assigned user stories and worked on the UML.
   
