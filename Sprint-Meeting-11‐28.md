@@ -17,6 +17,10 @@ Majd:
  * Fix bugs.
   
 Mike:  
+* Revamped Entrant UI (and half organizer)
+* Updated Storyboard
+* Implemented horizontal and vertical scrolling
+* Updated some functionality which broke as a result of UI
   
 Seth:  
  * added view attendees button
@@ -42,7 +46,10 @@ Majd:
  * Update UML and wiki.
   
 Mike:  
-  
+ * Complete rest of UI layout
+ * Updated Storyboard
+ * Small fixes
+
 Seth:  
   
 
