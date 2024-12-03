@@ -24,7 +24,7 @@ Kyle:
   
 Majd: Reading Week
   
-Mike:  
+Mike: Implementing some admin navigation
   
 Seth: Reading Week
   
