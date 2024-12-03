@@ -36,6 +36,11 @@ Majd:
  * Work on unit tests.
   
 Mike:  
+* UI Layouts in Figma
+* UI Implementation for entrants and organizers
+* UI functionality
+* Figma storyboard updates
+* Bugfixes
   
 Seth:  
 * plan to implement view attendees button
