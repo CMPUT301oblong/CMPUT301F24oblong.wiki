@@ -8,7 +8,7 @@ Kyle:  Reading Week
   
 Majd: Reading Week
   
-Mike:  
+Mike:  Implemented Admin Navigation (not image browser)
   
 Seth: Reading Week
   
